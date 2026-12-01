@@ -1,0 +1,23 @@
+
+[
+    {
+        "date": "2026-12-25",
+        "holiday_name": "Christmas",
+        "type": "PUBLIC_HOLIDAY"
+    },
+    {
+        "date": "2026-12-31",
+        "holiday_name": "Year End Holiday",
+        "type": "COMPANY_HOLIDAY"
+    },
+    {
+        "date": "2027-01-01",
+        "holiday_name": "New Year",
+        "type": "PUBLIC_HOLIDAY"
+    },
+    {
+        "date": "2027-01-14",
+        "holiday_name": "Pongal",
+        "type": "PUBLIC_HOLIDAY"
+    }
+]

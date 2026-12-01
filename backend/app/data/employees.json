@@ -1,0 +1,24 @@
+
+[
+    {
+        "employee_id": "EMP001",
+        "employee_name": "Vinoth",
+        "department": "IT",
+        "email": "vinoth@example.com",
+        "status": "ACTIVE"
+    },
+    {
+        "employee_id": "EMP002",
+        "employee_name": "Arun",
+        "department": "HR",
+        "email": "arun@example.com",
+        "status": "ACTIVE"
+    },
+    {
+        "employee_id": "EMP003",
+        "employee_name": "Kumar",
+        "department": "Finance",
+        "email": "kumar@example.com",
+        "status": "ACTIVE"
+    }
+]

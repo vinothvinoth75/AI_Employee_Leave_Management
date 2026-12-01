@@ -1,0 +1,28 @@
+[
+    {
+        "application_id": "a8eb7e43-5c9e-4b57-8672-3b5d0c67af5d",
+        "request_id": "f2cbc361-41cc-47c1-8f5c-f76fe90303d4",
+        "employee_id": "EMP001",
+        "employee_name": "Vinoth",
+        "leave_type": "casual_leave",
+        "from_date": "2026-12-10",
+        "to_date": "2026-12-12",
+        "total_days": 2,
+        "reason": "personal work",
+        "status": "PENDING",
+        "applied_at": "2026-12-01T11:17:27.980763"
+    },
+    {
+        "application_id": "3400c9ed-d7f6-4821-813c-3bc607adf53c",
+        "request_id": "e0160d3c-576f-42b6-bdd2-7b93a4042599",
+        "employee_id": "EMP001",
+        "employee_name": "Vinoth",
+        "leave_type": "casual_leave",
+        "from_date": "2026-12-10",
+        "to_date": "2026-12-11",
+        "total_days": 2,
+        "reason": "personal work",
+        "status": "PENDING",
+        "applied_at": "2026-12-01T11:21:55.762895"
+    }
+]

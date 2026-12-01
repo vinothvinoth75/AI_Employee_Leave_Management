@@ -1,0 +1,21 @@
+
+{
+    "casual_leave": {
+        "name": "Casual Leave",
+        "max_consecutive_days": 3,
+        "advance_notice_days": 2,
+        "description": "Used for personal and emergency purposes."
+    },
+    "sick_leave": {
+        "name": "Sick Leave",
+        "max_consecutive_days": 5,
+        "advance_notice_days": 0,
+        "description": "Used when an employee is sick or medically unfit."
+    },
+    "earned_leave": {
+        "name": "Earned Leave",
+        "max_consecutive_days": 15,
+        "advance_notice_days": 7,
+        "description": "Used for planned vacations and personal purposes."
+    }
+}
